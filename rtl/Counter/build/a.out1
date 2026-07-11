@@ -1,0 +1,12 @@
+**** module/scope: counter
+     Flip-Flops   : 4
+     Logic Gates  : 8
+     ADDER[4]: 1 units
+     LOG[13]: 1 unaccounted
+     LOG[14]: 1 unaccounted
+**** TOTALS
+     Flip-Flops   : 4
+     Logic Gates  : 8
+     ADDER[4]: 1 units
+     LOG[13]: 1 unaccounted
+     LOG[14]: 1 unaccounted

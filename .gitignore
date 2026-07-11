@@ -1,0 +1,36 @@
+# Vivado generated files
+.Xil/
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.wcfg
+*.xpr
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+
+# Icarus Verilog output
+*.vvp
+*.out
+
+# GTKWave
+*.vcd
+*.fst
+*.gtkw
+
+# ModelSim
+work/
+transcript
+vsim.wlf
+modelsim.ini
+
+# Temporary files
+*.tmp
+*.bak
+*~
+.DS_Store
+Thumbs.db
